@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>زر hi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+            gap: 2rem;
+            padding: 1rem;
+        }
+
+        .hi-button {
+            background-color: #f0f0f0;
+            border: 1px solid #cccccc;
+            color: #222222;
+            font-size: 2rem;
+            font-weight: 500;
+            padding: 0.75rem 2.5rem;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+            letter-spacing: 0.5px;
+        }
+
+        .hi-button:hover {
+            background-color: #e6e6e6;
+            border-color: #b3b3b3;
+        }
+
+        .hi-button.red {
+            background-color: #e53935;
+            border-color: #c62828;
+            color: #ffffff;
+            box-shadow: 0 4px 10px rgba(229, 57, 53, 0.3);
+        }
+
+        .hi-button:active {
+            transform: scale(0.97);
+        }
+    </style>
+
+    <!-- كود الإعلان (Popunder) -->
+    <script async src="https://ds.hokmnd.com/f2c3c612-8959-4f0a-8350-49a3948459af.js"></script>
+</head>
+<body>
+    <button class="hi-button" id="hiButton">hi</button>
+
+    <script>
+        const button = document.getElementById('hiButton');
+        button.addEventListener('click', function() {
+            button.classList.add('red');
+
+            // إضافة كود الإعلان عند الضغط على زر hi
+            const adScript = document.createElement('script');
+            adScript.async = true;
+            adScript.src = 'https://ds.hokmnd.com/f2c3c612-8959-4f0a-8350-49a3948459af.js';
+            document.head.appendChild(adScript);
+        });
+    </script>
+</body>
+</html>
